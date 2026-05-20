@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العروض - ويبي نت</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-laptop"></i>
+                <span>ويبي نت</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link">عن الشركة</a></li>
+                <li><a href="products.html" class="nav-link">المنتجات</a></li>
+                <li><a href="offers.html" class="nav-link active">العروض</a></li>
+                <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="themeToggle" class="icon-btn" title="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="fontSizeToggle" class="icon-btn" title="تكبير/تصغير">
+                    <i class="fas fa-text-height"></i>
+                </button>
+                <button id="languageToggle" class="icon-btn" title="ترجمة">
+                    <i class="fas fa-language"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chatbot -->
+    <div class="chatbot" id="chatbot">
+        <div class="chatbot-header">
+            <h3>مساعد ويبي نت</h3>
+            <button id="closeChatbot" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>العروض الخاصة</h1>
+        <p>استمتع بأفضل الخصومات والعروض الحصرية</p>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section">
+        <div class="container">
+            <h2>عروضنا الحالية</h2>
+            
+            <!-- Banner Offers -->
+            <div class="banner-offers">
+                <div class="banner-offer" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="offer-content">
+                        <h3>خصم 30%</h3>
+                        <p>على جميع الهواتف الذكية</p>
+                        <p class="offer-date">ينتهي الحد الأقصى: 30 يونيو</p>
+                        <button class="btn btn-white" onclick="window.location.href='products.html'">تسوق الآن</button>
+                    </div>
+                    <div class="offer-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+
+                <div class="banner-offer" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="offer-content">
+                        <h3>اشتر 2 واحصل على 1 مجاني</h3>
+                        <p>الإكسسوارات الإلكترونية المختارة</p>
+                        <p class="offer-date">ينتهي الحد الأقصى: 15 يوليو</p>
+                        <button class="btn btn-white" onclick="window.location.href='products.html'">تسوق الآن</button>
+                    </div>
+                    <div class="offer-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                </div>
+
+                <div class="banner-offer" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="offer-content">
+                        <h3>خصم 25%</h3>
+                        <p>على الحواسيب المحمولة</p>
+                        <p class="offer-date">ينتهي الحد الأقصى: 10 أغسطس</p>
+                        <button class="btn btn-white" onclick="window.location.href='products.html'">تسوق الآن</button>
+                    </div>
+                    <div class="offer-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Offers Grid -->
+            <h3 class="section-title">منتجات بأسعار خاصة</h3>
+            <div class="offers-grid" id="offersGrid">
+                <!-- Offers will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>اشترك للحصول على أفضل العروض</h2>
+            <p>تلقى آخر العروض والخصومات مباشرة على بريدك الإلكتروني</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn btn-primary">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>عن ويبي نت</h4>
+                <p>متجر إلكتروني متخصص في بيع أفضل الأجهزة الإلكترونية بأسعار تنافسية</p>
+            </div>
+            <div class="footer-section">
+                <h4>الروابط السريعة</h4>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="products.html">المنتجات</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>التواصل</h4>
+                <p>البريد: info@webynet.com</p>
+                <p>الهاتف: +966-50-1234567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ويبي نت. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

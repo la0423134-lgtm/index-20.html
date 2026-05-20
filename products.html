@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنتجات - ويبي نت</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-laptop"></i>
+                <span>ويبي نت</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link">عن الشركة</a></li>
+                <li><a href="products.html" class="nav-link active">المنتجات</a></li>
+                <li><a href="offers.html" class="nav-link">العروض</a></li>
+                <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="themeToggle" class="icon-btn" title="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="fontSizeToggle" class="icon-btn" title="تكبير/تصغير">
+                    <i class="fas fa-text-height"></i>
+                </button>
+                <button id="languageToggle" class="icon-btn" title="ترجمة">
+                    <i class="fas fa-language"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="chatbot" id="chatbot">
+        <div class="chatbot-header">
+            <h3>مساعد ويبي نت</h3>
+            <button id="closeChatbot" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <section class="page-header">
+        <h1>منتجاتنا</h1>
+        <p>تصفح مجموعتنا الواسعة من الأجهزة الإلكترونية والكهربائية</p>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="filters">
+                <h3>تصفية المنتجات</h3>
+                <div class="filter-group">
+                    <label>الفئة:</label>
+                    <select id="categoryFilter">
+                        <option value="">جميع الفئات</option>
+                        <option value="phones">الهواتف الذكية</option>
+                        <option value="laptops">الحواسيب المحمولة</option>
+                        <option value="tablets">الأجهزة اللوحية</option>
+                        <option value="electrical">الأجهزة الكهربائية</option>
+                        <option value="educational">الأجهزة التعليمية</option>
+                        <option value="accessories">الإكسسوارات</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>السعر:</label>
+                    <input type="range" id="priceFilter" min="0" max="10000" value="10000">
+                    <span id="priceValue">0 - 10000 ريال</span>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                
+                <div class="product-card" data-category="phones" data-price="4500">
+                    <img src="iphone-17.jpg.webp" alt="آيفون 17" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">آيفون 17</h4>
+                        <p class="product-price">4500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="phones" data-price="3200">
+                    <img src="google-pixel.jpg" alt="جوجل بكسل" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">جوجل بكسل</h4>
+                        <p class="product-price">3200 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="phones" data-price="3900">
+                    <img src="samsong-s24.jpg" alt="سامسونج S24" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">سامسونج S24</h4>
+                        <p class="product-price">3900 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="laptops" data-price="6500">
+                    <img src="dell-xps.jpg" alt="ديل XPS" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">ديل XPS</h4>
+                        <p class="product-price">6500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="laptops" data-price="3800">
+                    <img src="hp-pavilion.jpg" alt="اتش بي بافيليون" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">اتش بي بافيليون</h4>
+                        <p class="product-price">3800 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="laptops" data-price="4800">
+                    <img src="lenovo-thinkpad.jpg" alt="لينوفو ثينك باد" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">لينوفو ثينك باد</h4>
+                        <p class="product-price">4800 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="laptops" data-price="7500">
+                    <img src="macbook-pro.jpg" alt="ماك بوك برو" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">ماك بوك برو</h4>
+                        <p class="product-price">7500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tablets" data-price="1500">
+                    <img src="chromebook-tab.jpg" alt="كروم بوك تاب" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">كروم بوك تاب</h4>
+                        <p class="product-price">1500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tablets" data-price="1800">
+                    <img src="huawei-matepad.jpg" alt="هواوي ميت باد" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">هواوي ميت باد</h4>
+                        <p class="product-price">1800 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tablets" data-price="4200">
+                    <img src="ipad-pro.jpg" alt="آيباد برو" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">آيباد برو</h4>
+                        <p class="product-price">4200 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tablets" data-price="2900">
+                    <img src="samsung-galaxy-tab.jpg" alt="سامسونج جالاكسي تاب" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">سامسونج جالاكسي تاب</h4>
+                        <p class="product-price">2900 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tablets" data-price="5200">
+                    <img src="surface-pro.jpg" alt="سيرفس برو" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">سيرفس برو</h4>
+                        <p class="product-price">5200 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="electrical" data-price="150">
+                    <img src="electric-kettle.jpg" alt="غلاية كهربائية" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">غلاية كهربائية</h4>
+                        <p class="product-price">150 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="electrical" data-price="800">
+                    <img src="electric-oven.jpg" alt="فرن كهربائي" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">فرن كهربائي</h4>
+                        <p class="product-price">800 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="electrical" data-price="5500">
+                    <img src="smart-refrigerator.jpg" alt="ثلاجة ذكية" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">ثلاجة ذكية</h4>
+                        <p class="product-price">5500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="electrical" data-price="3200">
+                    <img src="washing-machine.jpg" alt="غسالة ملابس" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">غسالة ملابس</h4>
+                        <p class="product-price">3200 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="educational" data-price="8500">
+                    <img src="smart-board.jpg" alt="السبورة الذكية" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">السبورة الذكية</h4>
+                        <p class="product-price">8500 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="educational" data-price="1200">
+                    <img src="wacom-tablet.jpg" alt="تابلت واكوم للرسم" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">تابلت واكوم للرسم</h4>
+                        <p class="product-price">1200 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="250">
+                    <img src="logitech-mouse.jpg" alt="ماوس لوجيتك" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">ماوس لوجيتك</h4>
+                        <p class="product-price">250 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="600">
+                    <img src="magic-keyboard.jpg" alt="ماجيك كيبورد" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">ماجيك كيبورد</h4>
+                        <p class="product-price">600 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-price="450">
+                    <img src="samsung-buds.jpg" alt="سماعات سامسونج بودز" class="product-image">
+                    <div class="product-info">
+                        <h4 class="product-title">سماعات سامسونج بودز</h4>
+                        <p class="product-price">450 ريال</p>
+                        <button class="btn-add-cart"><i class="fas fa-shopping-cart"></i> إضافة للسلة</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>عن ويبي نت</h4>
+                <p>متجر إلكتروني متخصص في بيع أفضل الأجهزة الإلكترونية والكهربائية بأسعار تنافسية</p>
+            </div>
+            <div class="footer-section">
+                <h4>الروابط السريعة</h4>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="products.html">المنتجات</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>التواصل</h4>
+                <p>البريد: info@webynet.com</p>
+                <p>الهاتف: +966-50-1234567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ويبي نت. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

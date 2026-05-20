@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ويبي نت - الأجهزة الإلكترونية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-laptop"></i>
+                <span>ويبي نت</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link">عن الشركة</a></li>
+                <li><a href="products.html" class="nav-link">المنتجات</a></li>
+                <li><a href="offers.html" class="nav-link">العروض</a></li>
+                <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="themeToggle" class="icon-btn" title="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="fontSizeToggle" class="icon-btn" title="تكبير/تصغير">
+                    <i class="fas fa-text-height"></i>
+                </button>
+                <button id="languageToggle" class="icon-btn" title="ترجمة">
+                    <i class="fas fa-language"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chatbot -->
+    <div class="chatbot" id="chatbot">
+        <div class="chatbot-header">
+            <h3>مساعد ويبي نت</h3>
+            <button id="closeChatbot" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>مرحباً بك في ويبي نت</h1>
+            <p>أفضل متجر إلكتروني للأجهزة والإكسسوارات الإلكترونية</p>
+            <button class="btn btn-primary" onclick="window.location.href='products.html'">استكشف المنتجات</button>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <h2>الفئات الرئيسية</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>الهواتف الذكية</h3>
+                <p>أحدث الهواتف والموديلات</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-laptop"></i>
+                <h3>الحواسيب المحمولة</h3>
+                <p>لابتوبات عالية الأداء</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-tablet-alt"></i>
+                <h3>الأجهزة اللوحية</h3>
+                <p>آيباد وتابلت متنوع</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-headphones"></i>
+                <h3>الإكسسوارات</h3>
+                <p>جميع الإكسسوارات الإلكترونية</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-desktop"></i>
+                <h3>الأجهزة الإلكترونية</h3>
+                <p>أجهزة منزلية متطورة</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>الأجهزة التعليمية</h3>
+                <p>أدوات تعليمية حديثة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <h2>هل تبحث عن منتج معين؟</h2>
+        <p>تصفح مجموعتنا الواسعة من المنتجات الإلكترونية عالية الجودة</p>
+        <button class="btn btn-secondary" onclick="window.location.href='products.html'">اطلب الآن</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>عن ويبي نت</h4>
+                <p>متجر إلكتروني متخصص في بيع أفضل الأجهزة الإلكترونية بأسعار تنافسية</p>
+            </div>
+            <div class="footer-section">
+                <h4>الروابط السريعة</h4>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="products.html">المنتجات</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>التواصل</h4>
+                <p>البريد: info@webynet.com</p>
+                <p>الهاتف: +966-50-1234567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ويبي نت. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

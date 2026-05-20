@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن ويبي نت - الشركة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-laptop"></i>
+                <span>ويبي نت</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link active">عن الشركة</a></li>
+                <li><a href="products.html" class="nav-link">المنتجات</a></li>
+                <li><a href="offers.html" class="nav-link">العروض</a></li>
+                <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="themeToggle" class="icon-btn" title="تغيير المظهر">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="fontSizeToggle" class="icon-btn" title="تكبير/تصغير">
+                    <i class="fas fa-text-height"></i>
+                </button>
+                <button id="languageToggle" class="icon-btn" title="ترجمة">
+                    <i class="fas fa-language"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chatbot -->
+    <div class="chatbot" id="chatbot">
+        <div class="chatbot-header">
+            <h3>مساعد ويبي نت</h3>
+            <button id="closeChatbot" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>عن شركة ويبي نت</h1>
+        <p>تعرف على رحلتنا وقيمنا</p>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>من نحن؟</h2>
+                    <p>
+                        شركة ويبي نت هي رائدة في مجال التجارة الإلكترونية للأجهزة والإكسسوارات الإلكترونية. 
+                        تأسست الشركة بهدف توفير أفضل الأجهزة الحديثة بأسعار تنافسية وخدمة عملاء ممتازة.
+                    </p>
+                    <p>
+                        نحن نؤمن أن التكنولوجيا يجب أن تكون في متناول الجميع، وبذلك نسعى لتوفير منتجات عالية الجودة 
+                        بأسعار معقولة لجميع عملائنا.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-building"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="card">
+                <i class="fas fa-bullseye"></i>
+                <h3>رسالتنا</h3>
+                <p>
+                    توفير أفضل الأجهزة الإلكترونية والإكسسوارات بجودة عالية وأسعار تنافسية، 
+                    مع ضمان خدمة عملاء استثنائية وتجربة تسوق آمنة وسهلة.
+                </p>
+            </div>
+            <div class="card">
+                <i class="fas fa-eye"></i>
+                <h3>رؤيتنا</h3>
+                <p>
+                    أن نكون المتجر الإلكتروني الأول والموثوق للأجهزة الإلكترونية في المنطقة، 
+                    ملتزمين بالابتكار والجودة والخدمة المتميزة.
+                </p>
+            </div>
+            <div class="card">
+                <i class="fas fa-heart"></i>
+                <h3>قيمنا</h3>
+                <p>
+                    النزاهة - الجودة - رضا العملاء - الابتكار - المسؤولية الاجتماعية - 
+                    التطور المستمر والتميز في جميع جوانب أعمالنا.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>لماذا تختار ويبي نت؟</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>منتجات أصلية</h4>
+                    <p>جميع منتجاتنا أصلية وموثوقة من الموزعين المعتمدين</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h4>توصيل سريع</h4>
+                    <p>توصيل سريع وآمن لجميع أنحاء المملكة</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-undo"></i>
+                    <h4>سياسة الاسترجاع</h4>
+                    <p>إرجاع سهل وسريع خلال 30 يوم</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h4>دعم 24/7</h4>
+                    <p>فريق دعم عملاء متاح طوال الوقت</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-lock"></i>
+                    <h4>الحماية والأمان</h4>
+                    <p>تشفير آمن وحماية بيانات العملاء</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-tag"></i>
+                    <h4>أسعار تنافسية</h4>
+                    <p>أفضل الأسعار مع عروض مستمرة وخصومات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat">
+                <h3>10,000+</h3>
+                <p>عميل سعيد</p>
+            </div>
+            <div class="stat">
+                <h3>5,000+</h3>
+                <p>منتج متوفر</p>
+            </div>
+            <div class="stat">
+                <h3>50+</h3>
+                <p>علامة تجارية</p>
+            </div>
+            <div class="stat">
+                <h3>98%</h3>
+                <p>معدل الرضا</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>عن ويبي نت</h4>
+                <p>متجر إلكتروني متخصص في بيع أفضل الأجهزة الإلكترونية بأسعار تنافسية</p>
+            </div>
+            <div class="footer-section">
+                <h4>الروابط السريعة</h4>
+                <ul>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="products.html">المنتجات</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>التواصل</h4>
+                <p>البريد: info@webynet.com</p>
+                <p>الهاتف: +966-50-1234567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ويبي نت. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
